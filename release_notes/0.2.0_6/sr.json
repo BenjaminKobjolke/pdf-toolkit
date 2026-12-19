@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "build": 6,
+  "date": "2026-12-19",
+  "title": "Pouzdanije otvaranje datoteka",
+  "notes": [
+    "Otvaranje datoteka u već pokrenutom pregledaču sada je pouzdanije, uključujući putanje sa početnim ili završnim razmacima"
+  ]
+}

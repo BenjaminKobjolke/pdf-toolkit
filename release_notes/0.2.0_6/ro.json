@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "build": 6,
+  "date": "2026-12-19",
+  "title": "Deschidere mai fiabilă a fișierelor",
+  "notes": [
+    "Deschiderea fișierelor într-un vizualizator deja pornit este acum mai fiabilă, inclusiv pentru căile care au spații la început sau la sfârșit"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "build": 6,
+  "date": "2026-12-19",
+  "title": "Spoľahlivejšie otváranie súborov",
+  "notes": [
+    "Otváranie súborov v už spustenom prehliadači je teraz spoľahlivejšie, a to aj pri cestách s úvodnými alebo koncovými medzerami."
+  ]
+}

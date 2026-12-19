@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "build": 6,
+  "date": "2026-12-19",
+  "title": "Apertura de archivos más fiable",
+  "notes": [
+    "Ahora es más fiable abrir archivos en un visor que ya está en ejecución, incluso las rutas con espacios al principio o al final"
+  ]
+}

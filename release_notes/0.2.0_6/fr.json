@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "build": 6,
+  "date": "2026-12-19",
+  "title": "Ouverture des fichiers plus fiable",
+  "notes": [
+    "L’ouverture de fichiers dans une visionneuse déjà en cours d’exécution est désormais plus fiable, y compris pour les chemins comportant des espaces au début ou à la fin."
+  ]
+}

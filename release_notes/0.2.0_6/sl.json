@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "build": 6,
+  "date": "2026-12-19",
+  "title": "Zanesljivejše odpiranje datotek",
+  "notes": [
+    "Odpiranje datotek v že delujočem pregledovalniku je zdaj zanesljivejše, tudi pri poteh z začetnimi ali končnimi presledki"
+  ]
+}

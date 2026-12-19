@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "build": 6,
+  "date": "2026-12-19",
+  "title": "Luotettavampi tiedostojen avaaminen",
+  "notes": [
+    "Tiedostojen avaaminen jo käynnissä olevassa katseluohjelmassa on nyt luotettavampaa, myös silloin, kun polun alussa tai lopussa on välilyöntejä."
+  ]
+}

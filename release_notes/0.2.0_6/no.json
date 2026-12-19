@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "build": 6,
+  "date": "2026-12-19",
+  "title": "Mer pålitelig åpning av filer",
+  "notes": [
+    "Det er nå mer pålitelig å åpne filer i et visningsprogram som allerede kjører, også når filbanene har innledende eller avsluttende mellomrom"
+  ]
+}

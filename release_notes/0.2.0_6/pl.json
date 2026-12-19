@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "build": 6,
+  "date": "2026-12-19",
+  "title": "Bardziej niezawodne otwieranie plików",
+  "notes": [
+    "Otwieranie plików w już uruchomionej przeglądarce jest teraz bardziej niezawodne, także w przypadku ścieżek zawierających początkowe lub końcowe spacje"
+  ]
+}

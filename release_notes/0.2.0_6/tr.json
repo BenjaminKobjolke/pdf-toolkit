@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "build": 6,
+  "date": "2026-12-19",
+  "title": "Daha güvenilir dosya açma",
+  "notes": [
+    "Dosyaların zaten çalışmakta olan bir görüntüleyicide açılması artık daha güvenilir; başında veya sonunda boşluk bulunan yollar da buna dâhildir."
+  ]
+}

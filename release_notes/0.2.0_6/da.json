@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "build": 6,
+  "date": "2026-12-19",
+  "title": "Mere pålidelig åbning af filer",
+  "notes": [
+    "Det er nu mere pålideligt at åbne filer i en allerede startet fremviser, også når stierne indeholder indledende eller afsluttende mellemrum"
+  ]
+}

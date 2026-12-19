@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "build": 6,
+  "date": "2026-12-19",
+  "title": "Bestanden betrouwbaarder openen",
+  "notes": [
+    "Het openen van bestanden in een al actieve viewer is nu betrouwbaarder, ook bij paden met spaties aan het begin of einde"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "build": 6,
+  "date": "2026-12-19",
+  "title": "Apertura dei file più affidabile",
+  "notes": [
+    "L'apertura dei file in un visualizzatore già in esecuzione è ora più affidabile, anche per i percorsi con spazi iniziali o finali"
+  ]
+}

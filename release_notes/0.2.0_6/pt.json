@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "build": 6,
+  "date": "2026-12-19",
+  "title": "Abertura de ficheiros mais fiável",
+  "notes": [
+    "A abertura de ficheiros num visualizador já em execução é agora mais fiável, incluindo caminhos com espaços no início ou no fim."
+  ]
+}

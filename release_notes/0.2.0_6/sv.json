@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "build": 6,
+  "date": "2026-12-19",
+  "title": "Tillförlitligare filöppning",
+  "notes": [
+    "Det är nu tillförlitligare att öppna filer i ett visningsprogram som redan körs, även när sökvägarna har inledande eller avslutande blanksteg"
+  ]
+}

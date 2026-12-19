@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "build": 6,
+  "date": "2026-12-19",
+  "title": "Zuverlässigeres Öffnen von Dateien",
+  "notes": [
+    "Dateien lassen sich jetzt zuverlässiger in einem bereits laufenden Viewer öffnen, auch wenn die Pfade Leerzeichen am Anfang oder Ende enthalten."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "build": 6,
+  "date": "2026-12-19",
+  "title": "Mở tệp đáng tin cậy hơn",
+  "notes": [
+    "Việc mở tệp trong trình xem đang chạy sẵn hiện đáng tin cậy hơn, kể cả với các đường dẫn có khoảng trắng ở đầu hoặc cuối"
+  ]
+}

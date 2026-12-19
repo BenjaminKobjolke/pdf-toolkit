@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "build": 6,
+  "date": "2026-12-19",
+  "title": "Spolehlivější otevírání souborů",
+  "notes": [
+    "Otevírání souborů v již spuštěném prohlížeči je nyní spolehlivější, a to i u cest s mezerami na začátku nebo na konci."
+  ]
+}

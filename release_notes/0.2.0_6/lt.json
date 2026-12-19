@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "build": 6,
+  "date": "2026-12-19",
+  "title": "Patikimesnis failų atidarymas",
+  "notes": [
+    "Dabar failai patikimiau atidaromi jau veikiančioje peržiūros programoje, įskaitant kelius su tarpais pradžioje arba pabaigoje"
+  ]
+}

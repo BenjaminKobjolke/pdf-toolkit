@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "build": 6,
+  "date": "2026-12-19",
+  "title": "Failide avamine on nüüd töökindlam",
+  "notes": [
+    "Failide avamine juba töötavas vaaturis on nüüd töökindlam, sealhulgas kaustateed, mille alguses või lõpus on tühikud"
+  ]
+}

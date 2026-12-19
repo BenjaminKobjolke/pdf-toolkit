@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "build": 6,
+  "date": "2026-12-19",
+  "title": "Uzticamāka failu atvēršana",
+  "notes": [
+    "Failu atvēršana jau darbojošā skatītājā tagad ir uzticamāka, tostarp ceļiem ar atstarpēm sākumā vai beigās"
+  ]
+}
